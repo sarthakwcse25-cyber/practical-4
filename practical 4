@@ -1,0 +1,58 @@
+<html>
+<title> PRACTICAL 4</title>
+<body bgcolor="Pink">
+<h1> SARTHAK WANKHEDE </h1>
+<h2> CS25111 </h2>
+<body>
+<h2> College Time table <h2>
+<table border="1" brcolor="black">
+<tr>
+<th> Monday </th>
+<th> Tuesday </th>
+<th> Wednesday </th>
+<th> Thursday </th>
+<th> Friday </th> 
+<th> Saturday </th>
+</tr>
+<tr> 
+<td> Maths </td>
+<td> Science <td>
+<td> Games </td>
+<td> Iks </td>
+<td> English </td>
+<td> Holiday </td>
+</tr>
+<tr> 
+<td> Games </td>
+<td> Maths </td>
+<td> English </td>
+<td> Science </td>
+<td> Iks </td>
+<td> Holiday </td>
+</tr>
+<tr> 
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+<td> Holiday </td>
+</tr>
+<tr>
+<td> English </td>
+<td> Science </td>
+<td> Maths </td>
+<td> Iks </td>
+<td> Games </td>
+<td> Holiday </td>
+</tr>
+<tr> 
+<td> English </td>
+<td> Iks </td>
+<td> Science </td>
+<td> Maths </td>
+<td> Games </td>
+<td> Holiday </td>
+</tr>
+</body>
+</html>
